@@ -97,15 +97,15 @@ def play():
         ball.dy *= -1
 
     if ball.ycor() < -290:
-        ball. sety(-290)
+        ball.sety(-290)
         ball.dy *= -1
 
     if ball.xcor() > 390:
         ball.goto(0, 0)
         ball.dx *= -1
 
-        #Player A has scored a point
-        score_a +=1
+        #Player A point score
+        score_a += 1
         update_score()
 
     if ball.xcor() < -390:
@@ -113,7 +113,7 @@ def play():
         ball.dx *= -1
 
         #if player b scores
-        score_b +=1
+        score_b += 1
         update_score()
 
     #Accounting for collision so ball actually bounces back
