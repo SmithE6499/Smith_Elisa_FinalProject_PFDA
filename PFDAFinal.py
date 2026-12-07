@@ -4,7 +4,7 @@ import time
 win = turtle.Screen()
 
 win.title("Ping Pong!")
-win.bgpic("turt.jpg")
+win.bgcolor("black")
 win.setup(width=800, height=600)
 
 win.tracer(0)
