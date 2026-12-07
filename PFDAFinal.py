@@ -19,9 +19,9 @@ paddle_a.penup()
 paddle_a.goto(-350, 0)
 
 #paddle B creation
-paddle_b = turtle. Turtle()
+paddle_b = turtle.Turtle()
 paddle_b.speed(1)
-paddle_b. shape("square")
+paddle_b.shape("square")
 paddle_b.color("white")
 paddle_b.shapesize(stretch_wid=6, stretch_len=1)
 paddle_b.penup()
