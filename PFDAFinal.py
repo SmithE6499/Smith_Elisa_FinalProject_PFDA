@@ -82,3 +82,47 @@ score_display.write("Player A: 0 Player B: 0", align="center", font=("Courier", 
 def update_score():
     score_display.clear()
     score_display.write("Player A: {} Player B: {}".format(score_a, score_b), align="center", font=("Courier", 24, "normal"))
+
+#Main game Function
+def play():
+    global score_a, score_b
+
+    #move ball
+    ball.setx(ball.xcor() + ball.dx)
+    ball.sety(ball.ycor() + ball.dy)
+
+    #makes ball bounce of screen's edge
+    if ball.ycor() > 290:
+        ball.sety(290)
+        ball.dy *= -1
+
+    if ball.ycor() < -290:
+        ball. sety(-290)
+        ball.dy *= -1
+
+    if ball.xcor() > 390:
+        ball.goto(0, 0)
+        ball.dx *= -1
+
+        #Player A has scored a point
+        score_a +=1
+        update_score()
+
+    if ball.xcor() < -390:
+        ball.goto(0,0)
+        ball.dx *= -1
+
+        #if player b scores
+        score_b +=1
+        update_score()
+
+    #Accounting for collision so ball actually bounces back
+    if (ball.dx > 0) and ( 350 > ball.xcor() > 340) and (paddle_b.ycor() + 50 > ball.ycor() > paddle_b.ycor() -50):
+        #Change color of ball to show who touched last
+        ball.color("blue")
+        ball.dx *= -1
+
+    elif (ball.dx < 0) and (-350< ball.xcor() < -340) and (paddle_a.ycor() + 50 > ball.ycor() > paddle_a.ycor() -50):
+        #ditto last thing
+        ball.color("red")
+        ball.sx *= -1
