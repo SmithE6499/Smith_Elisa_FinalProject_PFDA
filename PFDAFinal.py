@@ -41,17 +41,17 @@ ball.dy = -2
 def paddle_a_up():
     y = paddle_a.ycor()
     y+=20
-paddle_a.sety(y)
+    paddle_a.sety(y)
 
 def paddle_a_down():
     y = paddle_a.ycor()
     y -= 20
-paddle_a.sety(y)
+    paddle_a.sety(y)
 
 def paddle_b_up():
     y = paddle_b.ycor()
     y+=20
-paddle_b.sety(y)
+    paddle_b.sety(y)
 
 def paddle_b_down():
     y = paddle_b.ycor()
@@ -64,3 +64,16 @@ win.onkeypress(paddle_a_up, "w")
 win.onkeypress (paddle_a_down, "s")
 win.onkeypress(paddle_b_up, "Up")
 win.onkeypress(paddle_b_down, "Down") 
+
+#Score variables
+score_a = 0
+score b = 0
+
+#Score Display
+score_display = turtle. Turtle()
+score_display. speed(0)
+score_display.color("white")
+score_display.penup()
+score_display.hideturtle()
+score_display.goto(0, 260)
+score_display.write("Player A: 0 Player B: 0", align="center", font=("Courier", 24, "normal"))
