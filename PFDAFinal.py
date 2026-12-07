@@ -67,7 +67,7 @@ win.onkeypress(paddle_b_down, "Down")
 
 #Score variables
 score_a = 0
-score b = 0
+score_b = 0
 
 #Score Display
 score_display = turtle. Turtle()
@@ -77,3 +77,8 @@ score_display.penup()
 score_display.hideturtle()
 score_display.goto(0, 260)
 score_display.write("Player A: 0 Player B: 0", align="center", font=("Courier", 24, "normal"))
+
+#Update for scoring
+def update_score():
+    score_display.clear()
+    score_display.write("Player A: {} Player B: {}".format(score_a, score_b), align="center", font=("Courier", 24, "normal"))
