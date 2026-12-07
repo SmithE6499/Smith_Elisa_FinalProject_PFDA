@@ -3,7 +3,7 @@ import time
 
 win = turtle.Screen()
 
-win.title("You win!")
+win.title("Ping Pong!")
 win.bgcolor("black")
 win.setup(width=800, height=600)
 
