@@ -126,3 +126,8 @@ def play():
         #ditto last thing
         ball.color("red")
         ball.sx *= -1
+
+    # Update the screen every 20 ms
+win.update()
+win.ontimer(play, 20)
+
