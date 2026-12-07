@@ -40,7 +40,7 @@ ball.dy = -2
 #Function to move paddles
 def paddle_a_up():
     y = paddle_a.ycor()
-    y+=20
+    y += 20
     paddle_a.sety(y)
 
 def paddle_a_down():
@@ -50,7 +50,7 @@ def paddle_a_down():
 
 def paddle_b_up():
     y = paddle_b.ycor()
-    y+=20
+    y += 20
     paddle_b.sety(y)
 
 def paddle_b_down():
