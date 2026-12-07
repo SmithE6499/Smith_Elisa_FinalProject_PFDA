@@ -30,7 +30,7 @@ paddle_b.goto(350, 0)
 #ball code
 ball = turtle.Turtle()
 ball.speed(1)
-ball.shape("square")
+ball.shape("star")
 ball.color("white")
 ball.penup()
 ball.goto(0, 0)
