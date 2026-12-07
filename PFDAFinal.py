@@ -70,8 +70,8 @@ score_a = 0
 score_b = 0
 
 #Score Display
-score_display = turtle. Turtle()
-score_display. speed(0)
+score_display = turtle.Turtle()
+score_display.speed(0)
 score_display.color("white")
 score_display.penup()
 score_display.hideturtle()
