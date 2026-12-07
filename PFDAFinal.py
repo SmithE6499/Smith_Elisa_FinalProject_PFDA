@@ -1,5 +1,6 @@
 import turtle
 import time
+import winsound
 
 win = turtle.Screen()
 
@@ -9,6 +10,9 @@ win.bgpic("turt.gif")
 win.setup(width=800, height=600)
 
 win.tracer(0)
+
+#sound function
+winsound.PlaySound("bgmusic.wav",winsound.SND_ASYNC)
 
 #code for first paddle "a" 
 paddle_a = turtle.Turtle()
