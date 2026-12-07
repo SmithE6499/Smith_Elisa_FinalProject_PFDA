@@ -26,3 +26,15 @@ paddle_b.color("white")
 paddle_b.shapesize(stretch_wid=6, stretch_len=1)
 paddle_b.penup()
 paddle_b.goto(350, 0)
+
+#ball code
+ball = turtle. Turtle()
+ball. speed(1)
+ball. shape("square")
+ball.color("white")
+ball.penup()
+ball.goto(0, 0)
+ball.dx = 2
+ball.dy = -2
+
+#functions to move paddles
