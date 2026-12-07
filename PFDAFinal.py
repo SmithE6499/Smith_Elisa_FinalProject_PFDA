@@ -4,14 +4,14 @@ import winsound
 
 win = turtle.Screen()
 
-win.title("Ping Pong!")
+win.title("𓆉Turtle Pong!𓆉")
 win.bgcolor("black")
 win.bgpic("turt.gif")
 win.setup(width=800, height=600)
 
 win.tracer(0)
 
-#sound function
+#sound function JUMPSCARE
 winsound.PlaySound("bgmusic.wav",winsound.SND_ASYNC)
 
 #code for first paddle "a" 
