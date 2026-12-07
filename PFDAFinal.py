@@ -13,7 +13,7 @@ win.tracer(0)
 paddle_a = turtle.Turtle()
 paddle_a.speed(0)
 paddle_a.shape("square")
-paddle_a.color("white")
+paddle_a.color("red")
 paddle_a.shapesize(stretch_wid=6, stretch_len=1)
 paddle_a.penup()
 paddle_a.goto(-350, 0)
@@ -22,7 +22,7 @@ paddle_a.goto(-350, 0)
 paddle_b = turtle.Turtle()
 paddle_b.speed(1)
 paddle_b.shape("square")
-paddle_b.color("white")
+paddle_b.color("blue")
 paddle_b.shapesize(stretch_wid=6, stretch_len=1)
 paddle_b.penup()
 paddle_b.goto(350, 0)
@@ -125,7 +125,7 @@ def play():
     elif (ball.dx < 0) and (-350< ball.xcor() < -340) and (paddle_a.ycor() + 50 > ball.ycor() > paddle_a.ycor() -50):
         #ditto last thing
         ball.color("red")
-        ball.sx *= -1
+        ball.dx *= -1
 
     # Update the screen every 20 ms
     win.update()
