@@ -28,9 +28,9 @@ paddle_b.penup()
 paddle_b.goto(350, 0)
 
 #ball code
-ball = turtle. Turtle()
-ball. speed(1)
-ball. shape("square")
+ball = turtle.Turtle()
+ball.speed(1)
+ball.shape("square")
 ball.color("white")
 ball.penup()
 ball.goto(0, 0)
