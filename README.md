@@ -1,10 +1,13 @@
 # Smith_Elisa_FinalProject_PFDA
 
-# Title
+## Title
 TurtlePong
 
 ## Repository
 https://github.com/SmithE6499/Smith_Elisa_FinalProject_PFDA.git
+
+## Video Demo
+https://youtu.be/wfpOKVLPOOM
 
 ## Description
 A simple pong-like turtle-themed game using turtle module. This is relavent to media and 
